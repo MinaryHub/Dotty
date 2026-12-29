@@ -257,5 +257,14 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
+
+<!-- Minary Studio back link -->
+<style>
+#minary-hub-back{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2147483000;display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:999px;background:rgba(15,20,32,.76);color:#eef2fa;border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:600 12px/1 system-ui,-apple-system,"Noto Sans KR",sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.28);opacity:.82;transition:opacity .15s,border-color .15s,transform .15s;touch-action:manipulation}
+#minary-hub-back:hover,#minary-hub-back:focus-visible{opacity:1;border-color:rgba(110,160,255,.8);transform:translateY(-1px);outline:none}
+#minary-hub-back svg{width:13px;height:13px;flex:none}
+@media(max-width:480px){#minary-hub-back{left:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));padding:5px 9px;font-size:11px}}
+</style>
+<a id="minary-hub-back" href="https://minary.studio/web/?utm_source=dotty" rel="noopener" aria-label="Back to Minary Studio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg><span>Minary Studio</span></a>
 </body>
 </html>
